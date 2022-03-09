@@ -1,0 +1,1 @@
+Info on Product class and it's various subcomponents.
