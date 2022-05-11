@@ -15,9 +15,15 @@ Bonus = multiplier * (1 - purchase price / average price).
 Public Products cannot be owned by anyone specifically. A Public Product is immediately put into the market as a whole and then anyone can use it. 
 
 ## Claim(target)
+The Product is a claim on something else, not necessarily a product unto itself. For example, a Stock in a Company is an example. It can also be a claim on a property, like a claim to a home elsewhere. Products with this are not meant to be permanent, but rather generated and destroyed by the system as needed.
+
 ## Consumable
+Consumables mark a product as specifically a consumable item. It should not have any use process.  (This may be abandoned or expanded on.
+
 ## ConsumerGood
-## Animal
+A Consumer Good Product is an ultimate product at the end of a production line. These products should never be used as an input to a process, nor directly as Capital. It may be used in capital to satisfy a want if it can. Consumer Goods are allowed additional freedom in terms of Quality, Bulk, Mass, and Wants. This additional variety makes using it in processes more difficult and unpredictable, making mass/energy conservation much more difficult. Often they will be derived from an Abstract Product.
+
+## Organism
 ## Livestock
 ## Pet
 ## MilitaryGood
