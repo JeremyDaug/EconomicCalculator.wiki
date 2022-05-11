@@ -13,13 +13,19 @@ They have a primary Name and a secondary Variant Name (Name(VariantName)) which 
 Products also have a list of connected processes. Specifically, it has connections to it's Failure Process, Use Processes, Consumption Processes, and Maintenance Processes. (Currently, if a process does not fit into one of these categories, products do not connect to it).
 
 ### Failure Process
-Failure Processes 
+Failure Processes are processes that are called when a product is degrading. If the process is null, then it either degrades into nothing, or it does not degrade (which is decided by tag). The process must be a Chance process. The chance of the product being returned vs the product not being returned can be calculated into the Mean Time To Failure of the product, which is used for replacement calculations.
 
 ### Use Processes
+Use processes are the ways in which a product can be used. These processes should include the product as a Capital to the process as using something does not destroy or consume it. Products can have multiple Use Processes.
+
 ### Consumption Processes
+Consumption is the way in which the product can be consumed. Consuming a product destroys it in return for some beneficial output. This Consumption Process should only have one input, the product, and no capital. The product should not be in the Output of the Process, but it is allowed.
+
 ### Maintenance Processes
+Maintenance processes are ways in which a product may be maintained. These processes should take the product as an input and have at least one chance output with the Product back. These processes are used to either reduce or negate the chance of losing the product.
 
 ## Product Tags
+Product Tags mark special properties of a product. Some have parameters attached to them. You con view a full list and explanation here.
 
 # Technology and Technology Groups
 
