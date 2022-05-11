@@ -25,7 +25,7 @@ Consumption is the way in which the product can be consumed. Consuming a product
 Maintenance processes are ways in which a product may be maintained. These processes should take the product as an input and have at least one chance output with the Product back. These processes are used to either reduce or negate the chance of losing the product.
 
 ## Product Tags
-Product Tags mark special properties of a product. Some have parameters attached to them. You con view a full list and explanation here.
+Product Tags mark special properties of a product. Some have parameters attached to them. You con view a full list and explanation [here](https://github.com/JeremyDaug/EconomicCalculator/wiki/Tags).
 
 # Technology and Technology Groups
 
