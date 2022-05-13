@@ -62,7 +62,13 @@ Processes also have various tags, and the products and wants which use it also h
 Jobs are a collection of processes that a pop can work in trivially. Generally, the processes should share a Skill, but this isn't necessarily required in all cases. It also records the primary labor it produces and the skill it uses.
 
 # Firms
-Firms are the first real organization of our system and is used for economic actors. Specifically, any organization which produces something which it sells on the market has a firm acting within it. 
+Firms are the first real organization of our system and is used for economic actors. Specifically, any organization which produces something which it sells on the market has a firm acting within it. Firms can also be subdivided into child Firms, if the firm is large enough. How independently these firms act is dependent on the structure of the Parent firm(s). 
+
+The Rank of a firm is at what level a Firm is at, with bigger Firms able to own or subdivide themselves into smaller Firms. Currently, there are 4 levels of Firms, Firm, Company, Corporation, and Megacorporation. The lowest level of firm can only act in one Market. Firms that act in many must at least be a Company and it's subdivisions are headquartered in their acting market region.
+
+Firms organize their Processes by the Jobs they do. Those who work there also have a wage and wage type, which defines how/when they are paid. The outputs of these jobs are considered available for sale by default in most cases. Where a process has an output which is another processes input, is where more thought is put into it.
+
+Lastly, the resources of a Firm can either be owned directly by the firm, or are owned by the owners/workers of the firm. Ownership by the workers/owners means that they are Loss Sharing, should the Firm be going down, they may sell or abandon some of their personal property for the firm.
 
 # Markets
 
