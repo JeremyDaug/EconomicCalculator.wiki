@@ -59,8 +59,10 @@ Processes also have an attached skill, which connects to the primary labor it de
 Processes also have various tags, and the products and wants which use it also have tags, allowing for the process to be made more flexible and highly detailed. These details will be explored in the Process Page.
 
 # Jobs
+Jobs are a collection of processes that a pop can work in trivially. Generally, the processes should share a Skill, but this isn't necessarily required in all cases. It also records the primary labor it produces and the skill it uses.
 
 # Firms
+Firms are the first real organization of our system and is used for economic actors. Specifically, any organization which produces something which it sells on the market has a firm acting within it. 
 
 # Markets
 
