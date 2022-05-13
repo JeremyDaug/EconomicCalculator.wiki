@@ -71,11 +71,21 @@ Firms organize their Processes by the Jobs they do. Those who work there also ha
 Lastly, the resources of a Firm can either be owned directly by the firm, or are owned by the owners/workers of the firm. Ownership by the workers/owners means that they are Loss Sharing, should the Firm be going down, they may sell or abandon some of their personal property for the firm.
 
 # Markets
+Markets are the nexus of activity in our system. Markets are where trades and transactions occur. Territories outside of markets do not have transactions, or are highly simplified, representing the disorganization and separation which exists. Firms, Pops, Territories, Institutions, and Governors all interact in the Market.
+
+Contrary to the name, non-market activities can happen in a Market. Markets are ways to consolidate and manage large regions of space and varied territories.
+
+Formally defined, the smallest market is considered to be any region of space which one could start at any given location, travel out to any other location, then back within one system day (24 hrs) technically. This can expand to more territory, but requires either political control over the connected territories, sufficient infrastructure to combine them naturally, or a change in rules to make it so by default (futuristic rulesets which set a planet as the smallest possible market.
 
 # Pops
+Pops are the people of the system. They are logically divided by their Market, Job, and Firm, allowing some pops in the same Market and Job to have better or worse lifestyles than others. Internally, they can be subdivided (currently) by Species(/subspecies) and Culture(/Subculture) with an subdivision that is runtime only currently (Movements).  The full list we hope to implement is Species, Morals(Not Final Name), Culture, Ideology, and Movement. We'll go over all of these parts on the Pop Page.
 
-## Species
-
-## Culture
+Pops also have a list of property that they control and own. They may use this to meet their desires which are defined by the sum of their internal subdivisions. Pops act with the intent of fulfilling or improving their ability to satisfy these desires. Pops are the buyers and sellers, workers and owners, producers and consumers. 
 
 # Territory
+Territory is currently a placeholder of sorts. In full, a Territory is a representation of a section of land, territory, or similar location. Like a Market, the smallest unit of land we accept by default is the distance one can travel in a day and still return to their home, regardless of their starting point. In practice, this means that a territory is typically a Hex that is 30 km to a side.
+
+How territories store data currently is a stopgap for testing purposes. The primary method will be to use a map to store the data of a large number of territories, in the form of images instead of json files.
+Territories have Resources that exist within them, available on the surface. This includes the physical land available and common resources like Water. It also includes Nodes, which are resources buried underground and need to be extracted.
+
+Currently, climate data is simplistic, but eventually maps and territories should store this data as well, allowing for Ecological calculations to be dealt with.
