@@ -38,6 +38,19 @@ Sorters are like refiners, but instead of extracting one product they produce al
 Scrapping is a process which encourages a failure process to accelerate. Often this is used to turn products that are less useful in their current form into more useful products.
 
 ## Scrubber
-
+A Scrubber is a process that can negate the outputs of other processes which are normally impossible to collect or store, like Carbon Dioxide. This process can be attached 
 
 # Production Tags
+Production Tags are applied to the inputs, capital, or outputs of a process and effect them. Additionally, either Products or Wants can have these and apply to both.
+
+## Consumed
+An Item marked as consumed uses it's own consumption process and as such is removed from the balancing calculations.
+
+## Optional (Bonus)
+A Product or Want that is optional is not required for the process to run, however, it gives a throughput bonus equivalent to (1+bonus) to all other parts if applied. Multiple parts can be optional, and they do stack linearly.
+
+## Fixed
+## Investment (Days)
+## Pollutant
+## Chance (Group, Weight)
+## Offset
