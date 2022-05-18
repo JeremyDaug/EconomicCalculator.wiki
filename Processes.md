@@ -1,0 +1,1 @@
+Processes are split into three sections
