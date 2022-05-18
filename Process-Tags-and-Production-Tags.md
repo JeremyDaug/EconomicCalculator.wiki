@@ -50,7 +50,13 @@ An Item marked as consumed uses it's own consumption process and as such is remo
 A Product or Want that is optional is not required for the process to run, however, it gives a throughput bonus equivalent to (1+bonus) to all other parts if applied. Multiple parts can be optional, and they do stack linearly.
 
 ## Fixed
-## Investment (Days)
+A Fixed Product or Want ignores all bonuses to a process. A Product can be fixed in any category, Input, Capital, and Output. It is often advised to take this into account. Fixed inputs are destroyed like normal inputs unless also marked as Consumed.
+
+## Investment
+An Investment product is typically used for a long process, like crops. Only Inputs can be morked as an investment. A Long term process only takes in an Investment product once, and all at once, at the start. Using an investment in a process that has a minimum time of less than 1 day is meaningless.
+
 ## Pollutant
+A Pollutant is an output of a process which cannot be trivially captured by a process and will be immediately expelled into the environment. This output can be offset by a Scrubbing Process.
+
 ## Chance (Group, Weight)
-## Offset
+Chance products are Outputs which are not guaranteed. There should be multiple options, which can be selected from. Each option is put into a different group which is defined by a single letter. The weight attached to each in the same group is added together to get the final group weight currently. One group will be selected from all available groups. If there is only one group, it will always be selected.
