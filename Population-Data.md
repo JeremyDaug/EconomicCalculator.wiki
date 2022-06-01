@@ -23,4 +23,10 @@ Desperation is the meter of how difficult life is for these people. Often, it ri
 Uncertainty is the meter of how certain a pop is in their own safety. Uncertain pops will seek to increase their security in any way they can. If they are poor they will seek to increase their savings. If they are rich they'll seek to improve their physical security and hide their wealth. Investors, Speculators, and Entrepreneurs will begin decreasing their risk. Leaders will begin hunkering down. This usually occurs when certain events occur, or times become more unstable and volatile.
 
 ## Subdivisions
-Populations have many subdivisions which allow for the pop to evolve and build up an identity. In action, these alter how a pop acts and helps define what they want, need, or consider necessary. 
+Populations have many subdivisions which allow for the pop to evolve and build up an identity. In action, these alter how a pop acts and helps define what they want, need, or consider necessary. Currently, the system only has 2 subdivisions, Species and Culture. These are low and high level and can act as a starting point for the system.
+
+### Species
+### Spirit
+### Culture
+### Politics
+### Movements
