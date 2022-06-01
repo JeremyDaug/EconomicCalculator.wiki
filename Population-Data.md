@@ -26,7 +26,21 @@ Uncertainty is the meter of how certain a pop is in their own safety. Uncertain 
 Populations have many subdivisions which allow for the pop to evolve and build up an identity. In action, these alter how a pop acts and helps define what they want, need, or consider necessary. Currently, the system only has 2 subdivisions, Species and Culture. These are low and high level and can act as a starting point for the system.
 
 ### Species
-### Spirit
+Species is the physical reality of a pop. It gives the minimum life requirements of a pop which need to be met for them to survive. It also contains ingrained physical instincts of the pops, split into various categories. It also has tags which allow for more complex interactions and rules. Currently, those categories are Ingroup/Outgroup, Pacifism/Aggression, and Independence/Hierarchy. Considered Additions Altruism/Egoism, Consistent/Erratic.
+
+Ingroup/Outgroup is how easily they subdivide and form groups. High ingroup Preference makes internal groups quicker and easier to form, though also less friendly with other groups. High Outgroup Preference makes groups larger and more new groups less likely to form, but it also reduces the likelihood that changes will occur.
+
+Pacifism/Aggression is how quick the species is to violence and aggressive activities. High Aggression makes the species more combative, more likely to lash out in hard times, but also more competitive and faster to improve. High Pacifism makes them less prone to violence and aggression, making them easier to oversee, but it also reduces their competitiveness, slowing skill growth and making new Firms less likely to form.
+
+Independence/Hierarchy is how willing the species is to form hierarchies. A highly Hierarchical species tend to form hierarchies as soon as possible, and they tend to be highly vertical, allowing them to organize more quickly, but also reducing their ability to challenge said hierarchies. High independence makes hierarchies slower to form and makes hierarchies inherently more unstable, but it also reduces the ability to organize around such hierarchies.
+
+### Morals
+Morals are a kind of base layer of social interaction for a species, it's a substrata below Culture and often covers large areas of geography. It allows groups within it's reach to interact more easily than with those outside it. Think Christendom as compared to the cultures within Europe. It can define some common desires and wants like a craving for a specific 'common' food, though desires are less likely in this strata. It also has Tags. It's Meters are Care/Harm, Fairness/Cheating, Liberty/Oppression, Loyalty/Independence, Authority/Subversion, Sanctity/Profanity.
+
 ### Culture
-### Politics
+Culture is the larger social community that the pop belongs to. It can be thought of as how they act when not actively thinking. It should come with many desires to satisfy and has similar meters to define how they tend to act.  Tags also add more definition as well. 
+
+### Ideology
+
+
 ### Movements
