@@ -14,8 +14,11 @@ Bonus = multiplier * (1 - purchase price / average price).
 ## Public(Spread)
 Public Products cannot be owned by anyone specifically. A Public Product is immediately put into the market as a whole and then anyone can use it. 
 
-## Claim(target)
-The Product is a claim on something else, not necessarily a product unto itself. For example, a Stock in a Company is an example. It can also be a claim on a property, like a claim to a home elsewhere. Products with this are not meant to be permanent, but rather generated and destroyed by the system as needed.
+## Claim(Target)
+The product is a claim of ownership on some other product or thing, such as a deed to land or ownership of a home for renting. This allows ownership of a Fixed good to leave a territory, without actually moving it. Target is for what it claims, Product is the only valid option.
+
+## Share(Target)
+The product is a Share of ownership on a firm. This gives them a portion of the profits / dividends of the company and can allow them to vote in board decisions. Firms is for what it claims, Firm is the only valid currently.
 
 ## Consumable
 Consumables mark a product as specifically a consumable item. It should not have any use process.  (This may be abandoned or expanded on.
