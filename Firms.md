@@ -1,0 +1,2 @@
+# Firms
+Firms are the main productive actor of the system. Firms are those organizations which use processes. They consume inputs, use capital, and create their outputs. Firms are by default considered to be profit seeking, loss avoiding enterprises. This means that they follow the money. The more they are rewarded for something the more they tend to do it. If something is losing money, they tend to avoid it.
