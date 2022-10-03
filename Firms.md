@@ -16,6 +16,7 @@ A firm can access more information by various means (see TimeblockMechanism.md).
 - It can gather information from the market, giving it an estimate of how much was bought, sold, and if there was excess demand at the current price as well as what the current (average) market price is. 
 - It can target it's competition, gathering information about them, such as checking out their past information as well as if they have any additional things which could be adopted or borrowed from them. 
 - It can also look to neighboring markets to see if they have excess demand which needs to be supplied.
+- If available, they can gather information from further abroad. If access to certain technologies or services (news, messengers, telecommunications, etc) they can learn about other markets, and possibly even reach the 'global' market.
 
 With this additional information, a firm can more easily tell whether it should alter prices or quotas and in which direction, giving them a greater staying power in the long run. For those jobs which have lots of different things they produce it also gives them a way to reduce unprofitable processes in favor of more profitable ones.
 
