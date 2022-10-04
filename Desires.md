@@ -16,7 +16,9 @@ Our exchange constant, the exchange ratio from a tier above to a tier below, is 
 
 An example, 1 Widget at Tier X and 1 Gadget at Tier Y is equivalent to 0.75 ^ (X - Y). So a difference of 1 Tier upwards is 0.75, 2 tiers 0.75^2, and so on. 0.75 is an arbitrary value and may be changed later.
 
-This exchange value is measured based on units of the desire, not relative to the total number of units in that tier nor the total satisfaction of the tier. Doing it based on unit creates a much stronger downward pressure on items. A tier with a singular item doesn't have an outsized weight over a lower tier with many items.
+This exchange value is measured based on units of the desire, not relative to the total number of units in that tier nor the total satisfaction of the tier. Doing it based on unit creates a much stronger downward pressure on items. A tier with a singular item doesn't have an outsized weight over a lower tier with many items. While making the desire relative to the quantity of that item, or the total satisfaction would make small tiers have much larger weights than they probably should.
+
+Additionally, the exchange value here, is not a specific point of value, but rather a check to see if a person considers it to be valid or not. If a Pop has 1 Widget at Tier 2, and someone else is offering some Gadgets, the minimum exchange value is 0.75 Gadget to 1 Widget, if they can get more they will accept it, if the are offered less, they will not accept it.
 
 # Satisfaction Priority
 
