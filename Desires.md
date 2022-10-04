@@ -10,6 +10,10 @@ Desires have a target that needs to be satisfied, and this value repeats at ever
 
 As mentioned, Desires organizes items into a series of tiers of value. The way it works is that items of a lower tier are more valuable than items of a higher tier. 
 
-The way this works is that items of one unit are considered to be equal to more than items in higher tiers, and less in lower tiers.
+The way this works is that items of one unit are considered to be equal to more than items in higher tiers and less in lower tiers.
 
 An example, 1 Widget at Tier X and 1 Gadget at Tier Y is equivalent to 0.75 ^ (X - Y). So a difference of 1 Tier upwards is 0.75, 2 tiers 0.75^2, and so on. 0.75 is an arbitrary value and may be changed later.
+
+This exchange value is measured based on units of the desire, not relative to the total number of units in that tier nor the total satisfaction of the tier. Doing it based on unit creates a much stronger downward pressure on items. A tier with a singular item doesn't have an outsized weight over a lower tier with many items.
+
+# Total Satisfaction
