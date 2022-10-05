@@ -16,25 +16,25 @@ Our exchange constant, the exchange ratio from a tier above to a tier below, is 
 
 An example, 1 Widget at Tier X and 1 Gadget at Tier Y is equivalent to 0.75 ^ (X - Y). So a difference of 1 Tier upwards is 0.75, 2 tiers 0.75^2, and so on. 0.75 is an arbitrary value and may be changed later.
 
-This exchange value is measured based on units of the desire, not relative to the total number of units in that tier nor the total satisfaction of the tier. Doing it based on unit creates a much stronger downward pressure on items. A tier with a singular item doesn't have an outsized weight over a lower tier with many items. While making the desire relative to the quantity of that item, or the total satisfaction would make small tiers have much larger weights than they probably should.
+This exchange value is measured based on units of the desire, not relative to the total number of units in that tier nor the total satisfaction of the tier. Doing it based on unit creates a much stronger downward pressure on items. A tier with a singular item doesn't have an outsized weight over a lower tier with many items. While making the Desire relative to the quantity of that item or the total satisfaction would make small tiers have much larger weights than they probably should.
 
-Additionally, the exchange value here, is not a specific point of value, but rather a check to see if a person considers it to be valid or not. If a Pop has 1 Widget at Tier 2, and someone else is offering some Gadgets, the minimum exchange value is 0.75 Gadget to 1 Widget, if they can get more they will accept it, if the are offered less, they will not accept it.
+Additionally, the exchange value here is not a specific point of value but rather a check to see if a person considers it to be valid or not. If a Pop has 1 Widget at Tier 2, and someone else is offering some Gadgets, the minimum exchange value is 0.75 Gadget to 1 Widget. If they can get more, they will accept it. If they are offered less, they will not accept it.
 
 # Satisfaction Priority
 
-In Desires there is a strict order by which it reserves and consumes it's desires.
+In Desires, there is a strict order by which it satisfies its desires.
 
-It always consumes/reserves products first, then it does wants. The products are consumed/reserved by tier order, starting with the lowest and working it's way up until either all product desires are satisfied, or it runs out of products that can satisfy it. Those which aren't desired or are left over are moved into Excess Property for later use and consideration.
+It always does products first. Then it does wants. The products are reserved by tier order, starting with the lowest and working their way up until all product desires are satisfied, or it runs out of products that can satisfy them. Those which aren't desired or are left over are moved into Excess Property for later use and consideration. At this point, all products have been marked, and their satisfaction has been locked in.
 
-Once all products have been either claimed or put aside it does Wants. Wants take products which are being consumed or reserved for ownership and tries to use the wants they produce first. Once it runs out of existing sources of the want it will use products from our Excess Property pool. Specifically, it will try to find ownership sources first, then use, then consumption sources. Ownership is the most useful form of satisfaction as it doesn't destroy the item and requires no time. Use is next best as usage requires time, but still doesn't use the product up. Last is Consumption as it takes up both time and consumes the product, destroying at least part of it.
+Once all products have been claimed or put aside, it does Want Desires. Wants can be satisfied by reserving owned products, removing them from future selection, or using or consuming them. Because Product Desires have been satisfied already, wants can consume those products as well. It will walk up the tiers of wants, reserving and recording what it will do for our purposes later. This is so we can predict and calculate how it could improve its situation via trade and only consume at the end of the day when all trades are complete.
 
 # Total Satisfaction
 
-Total satisfaction is the measure of how pleased an Entity is. This can be devised into 5 methods.
-* The Full Satisfaction, which is measured by the highest tier that is totally satisfied.
+Total satisfaction is the measure of how pleased an Entity is. This can be devised into five methods.
+* The Full Satisfaction, which is measured by the highest tier that is satisfied.
 * The Hard Satisfaction, which is the measure of all tiers which are satisfied, removing those which don't have anything within them.
-* The Quantity Satisfied, the total units which is supplied to make them happy.
-* The Partial Satisfaction, the amount of satisfaction received above full satisfaction. This is measured as the sum of each tier with satisfaction times our Exchange Constant (0.75).
+* The Quantity Satisfied, the total units which are supplied to make them happy.
+* The Partial Satisfaction, the amount of satisfaction received above satisfaction. This is measured as the sum of each tier with satisfaction times our Exchange Constant (0.75).
 * The Market-Value Satisfaction, the quantity satisfied, but in monetary terms of the local market.
 
 ### Full Satisfaction
