@@ -13,7 +13,7 @@ Processes without skills cannot be improved by skill and have Skill Minimums and
 
 ## Special Process Types
 
-###Labor Processes
+### Labor Processes
 Labor Processes are made for skills. They have only two requirements, taking in time and outputting the labor for said skill. Because of how Skills and Processes interact, labors and those processes which accept those labors should be given some extra thought. If both a skill's labor and it's processes have a bonus from skill level, could result in double dipping on throughput. As such, it is best to keep processes such that onl
 
 ## The Most Complex Process(es) Example
