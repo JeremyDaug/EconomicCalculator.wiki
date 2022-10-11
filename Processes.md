@@ -11,10 +11,27 @@ Processes can also have an attached skill which it draws from the Pop doing it, 
 
 Processes without skills cannot be improved by skill and have Skill Minimums and Maximums of 0. Failure Processes are the prime example of this, as they don't happen because of a Pop's skill, but automatically. Consumption processes can also have many similar processes. Maintenance and Use may or may not have a skill requirement attached to them and many other processes may not have skills attached.
 
+Because of this, skills should be applied only to either that skill's labor, or to all other processes which consume it's labor, not both. Alternatively, labor inputs should be fixed to limit double dipping.
+
 ## Special Process Types
 
 ### Labor Processes
-Labor Processes are made for skills. They have only two requirements, taking in time and outputting the labor for said skill. Because of how Skills and Processes interact, labors and those processes which accept those labors should be given some extra thought. If both a skill's labor and it's processes have a bonus from skill level, could result in double dipping on throughput. As such, it is best to keep processes such that onl
+Labor Processes are made for skills. They have only two requirements, taking in time and outputting the labor for said skill. Nothing else should be required as tools would be connected to the process in particular.
+
+### Use Processes
+Use Processes are ways in which a product can be used. It has only one requirement, a unit of product which is being used as a Capital. It should also take some amount of time as an Input also, but this isn't a hard requirement.
+
+### Consumption Processes
+Consumption processes are ways in which a product can be consumed. It requires that one unit of the product in question be taken as input, some amount of time is also common, but hardly required. As little as possible other stuff should be required.
+
+### Failure Processes
+Failure processes is how a product decays, malfunctions, or otherwise is destroyed. These must have only one input, a unit of the product, and no capital inputs. It's output should be a chance output, between the product normally, and whatever it decays into. The chance weight of it decaying vs not should be included within it.
+
+### Maintenance Processes
+Maintenance processes are the counter to Failure Processes. If these are called on a product, they don't even roll for failure. It requires 1 unit of the product as an input, and should have it as an output, it might have it as a chance output, but that is not required.
+
+### Scrapping Processes
+Scrapping processes are kind of like forced Failure processes, they take products and intentionally degrade them, often expending labor, and using capital to cause the items to decay more rapidly.
 
 ## The Most Complex Process(es) Example
 To show much how all of this works together, we'll create a process which is as complex as possible, including everything we've mentioned before.
@@ -25,15 +42,9 @@ Input: 1 Hour, Output: 1 Laboring, Skills 2-3, Minimum Time 0
 Input: 1 Fuel, Capital: 1 Heater, Output: 10 Heat, 1 Exhaust, Skill 0-0, Minimum Time: 1
 ### BS Chemical Alteration
 Inputs: 1 Laboring (Fixed), 1 Reactants, 1 Accelerant (Optional+20%), 1 Surfactant (Consumed), 10 Heat
-Capital: 1 Catalyst (Optional+30%), 1 Utensil(s)
+Capital: 1 Catalyst (Optional+30%), 1 Utensil Set, 1 Pot (Fixed)
+Output: 0.5 Resultant, 0.25 Resultant (Chance A-1), 0.25 Reactants (Chance A-1), 0.5 Resultant (Chance B-2), 2 CO2 (Pollutant)
 
-Optional
-Consumed
-Fixed
-Investment
-Pollutant
-Chance
-Offset
 
 ## Process Nesting
 The primary way processes are made more flexible is through Process Nesting. Processes can be added together and chained into synthetic processes. However, processes which are joined must meet certain conditions. The process being combined must have as an output one of the inputs of the other. Capital products cannot be replaced by this, however capital wants can, though the process being combined with the Capital want must be a Use Process.
