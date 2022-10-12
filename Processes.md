@@ -41,9 +41,13 @@ Input: 1 Hour, Output: 1 Laboring, Skills 2-3, Minimum Time 0
 ### Heating Element Process
 Input: 1 Fuel, Capital: 1 Heater, Output: 10 Heat, 1 Exhaust, Skill 0-0, Minimum Time: 1
 ### BS Chemical Alteration
-Inputs: 1 Laboring (Fixed), 1 Reactants, 1 Accelerant (Optional+20%), 1 Surfactant (Consumed), 10 Heat
-Capital: 1 Catalyst (Optional+30%), 1 Utensil Set, 1 Pot (Fixed)
-Output: 0.5 Resultant, 0.25 Resultant (Chance A-1), 0.25 Reactants (Chance A-1), 0.5 Resultant (Chance B-2), 2 CO2 (Pollutant)
+- Inputs: 1 Laboring (Fixed), 1 Reactants, 1 Accelerant (Optional+20%), 1 Surfactant (Consumed), 10 Heat
+
+- Capital: 1 Catalyst (Optional+30%), 1 Utensil Set, 1 Pot (Fixed)
+
+- Output: 0.5 Resultant, 0.25 Resultant (Chance A-1), 0.25 Reactants (Chance A-1), 0.5 Resultant (Chance B-2), 2 CO2 (Pollutant)
+
+
 
 
 ## Process Nesting
