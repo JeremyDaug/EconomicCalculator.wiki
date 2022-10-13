@@ -8,17 +8,15 @@ Desires have a target that needs to be satisfied, and this value repeats at ever
 
 # Exchanging Items
 
-As mentioned, Desires organizes items into a series of tiers of value. The way it works is that items of a lower tier are more valuable than items of a higher tier. 
+As mentioned, Desires organizes items into a series of tiers of value. Items within a tier are considered, unit for unit, equivalent. As such, an item will only be given up for an item of the same tier if it receives more units than it gives up. Items of a lower tier are more valuable than items of a higher tier, as such if offered to exchange an item of a higher tier for an item of a lower tier, the amount desired will be less.
 
-The way this works is that items of one unit are considered to be equal to more than items in higher tiers and less in lower tiers.
+Our exchange constant, the exchange ratio from a tier above to a tier below, is currently equal to 0.9. So, for the exchange to be considered a gain for the person, they must give up 1 unit of the higher tier for no less than 0.9 units of the tier below it. For 2 tiers it's 0.81 units, for 3 it's 0.729 and so on.
 
-Our exchange constant, the exchange ratio from a tier above to a tier below, is currently equal to 0.75.
-
-An example, 1 Widget at Tier X and 1 Gadget at Tier Y is equivalent to 0.75 ^ (X - Y). So a difference of 1 Tier upwards is 0.75, 2 tiers 0.75^2, and so on. 0.75 is an arbitrary value and may be changed later.
+An example, 1 Widget at Tier X and 1 Gadget at Tier Y is equivalent to 0.9 ^ (X - Y). So a difference of 1 Tier upwards is 0.9, 2 tiers 0.9^2, and so on. 0.9 is an arbitrary value and may be changed later.
 
 This exchange value is measured based on units of the desire, not relative to the total number of units in that tier nor the total satisfaction of the tier. Doing it based on unit creates a much stronger downward pressure on items. A tier with a singular item doesn't have an outsized weight over a lower tier with many items. While making the Desire relative to the quantity of that item or the total satisfaction would make small tiers have much larger weights than they probably should.
 
-Additionally, the exchange value here is not a specific point of value but rather a check to see if a person considers it to be valid or not. If a Pop has 1 Widget at Tier 2, and someone else is offering some Gadgets, the minimum exchange value is 0.75 Gadget to 1 Widget. If they can get more, they will accept it. If they are offered less, they will not accept it.
+Additionally, the exchange value here is not a specific point of value but rather a check to see if a person considers it to be valid or not. If a Pop has 1 Widget at Tier 2, Desires a Gadget at Tier 1, and someone else is offering some Gadgets, the minimum exchange value is 0.9 Gadget to 1 Widget. If they can get more, they will accept it. If they are offered less, they will not accept it.
 
 # Satisfaction Priority
 
@@ -34,7 +32,7 @@ Total satisfaction is the measure of how pleased an Entity is. This can be devis
 * The Full Satisfaction, which is measured by the highest tier that is satisfied.
 * The Hard Satisfaction, which is the measure of all tiers which are satisfied, removing those which don't have anything within them.
 * The Quantity Satisfied, the total units which are supplied to make them happy.
-* The Partial Satisfaction, the amount of satisfaction received above satisfaction. This is measured as the sum of each tier with satisfaction times our Exchange Constant (0.75).
+* The Partial Satisfaction, the amount of satisfaction received above satisfaction. This is measured as the sum of each tier with satisfaction times our Exchange Constant (0.9).
 * The Market-Value Satisfaction, the quantity satisfied, but in monetary terms of the local market.
 
 ### Full Satisfaction
@@ -51,3 +49,15 @@ Partial Satisfaction is a measure of how much is being satisfied above our full 
 
 ### Market-Value Satisfaction
 Market-Value Satisfaction would act as a more accurate measure of material wealth as compared to Quantity Satisfied. Instead of taking value on a per-unit basis, it multiplies the items by their Market Value (could be measured by local, remote, and global terms). Assuming the market is relatively undisturbed, it would show a reasonably accurate measure of their wealth in the market. There is one big caution with this, which is that the less free the market, the more interference and intervention in the market by particular actors, the less accurate it will tend to be. For example, a planned economy could distort it by artificially raising or lowering prices on certain goods to distort how prosperous a pop actually is.
+
+# Desire for a Product
+Desire for a product is based on how much that product can satisfy easily or not. There are multiple ways to calculate this however.
+
+## Prima-Facie Satisfaction
+This is the easiest and quickest form of checking. It checks to see if we desire it at all, ignoring whether we actually need it or not. Then it checks for any wants it would help fulfill also. If it does it would give credit based on how many it could satisfy and whether it would need something more to complete that process or not. This would be used for a quick check of desire, and could even be precalculated based on the various things which add desire for the product. Product Desires counting as 1, wants which come from ownership counting as 1, getting more desire if it's used in a process to satisfy a want, and so on.
+
+## Current Satisfaction
+Current satisfaction would be a more particular count and would be the more often used value, it would end up looking at it as a desire and trying to apply it to wants. This could make it far more costly in terms of calculation, but some shortcuts would certainly help. When actually done it could be used as a way to modify without completely redoing satisfaction calculations however and should be done.
+
+## Product Cost
+This is the opposite of the previous two and focuses on what would change if an item or items were removed. This could hypothetically be combined with Current Satisfaction or Prima-Facie Satisfaction into a singular function or pair of functions, one for addition and one for removal. 
