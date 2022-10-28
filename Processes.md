@@ -13,22 +13,33 @@ Processes without skills cannot be improved by skill and have Skill Minimums and
 
 Because of this, skills should be applied only to either that skill's labor or to all other processes which consume its labor, not both. Alternatively, labor inputs should be fixed to limit double dipping.
 
+## Special Considerations
+
+### Capital Wants
+Wants can be included as input, capital, or output, but special consideration is used for Capital Wants. Capital wants are wants that are specifically satisfied by a use process. Because of this, any process with a Use Capital _**MUST**_ be combined with another process to satisfy and remove it. 
+
+For now, the system is set up to throw an error on any process which has a Capital Want.
+
 ## Special Process Types
 
 ### Labor Processes
-Labor Processes are made for skills. They have only two requirements, taking in time and outputting the labor for said skill. Nothing else should be required as tools would be connected to the process in particular.
+Labor Processes are made for skills. They have only two requirements, taking in time and outputting the labor for said skill. Nothing else should be required as tools would be connected to the process the labor is fed to.
 
 ### Use Processes
-Use Processes are ways in which a product can be used. It has only one requirement, a unit of product which is being used as a Capital. It should also take some amount of time as an Input also, but this isn't a hard requirement.
+Use Processes are ways in which a product can be used. It has only two requirements, a unit of the product used as Capital, and it cannot have any Capital Wants. It should also take some time as Input, but this isn't a hard requirement.
+
+A product can only have one Use Process currently.
 
 ### Consumption Processes
-Consumption processes are ways in which a product can be consumed. It requires that one unit of the product in question be taken as input, some amount of time is also common, but hardly required. As little as possible other stuff should be required.
+Consumption processes are ways in which a product can be consumed. It requires that one unit of the product in question be taken as input. Some amount of time is also common but hardly required. The last requirement is that it should have no Capital Wants.
+
+Each product can only have one consumption process.
 
 ### Failure Processes
-Failure processes is how a product decays, malfunctions, or otherwise is destroyed. These must have only one input, a unit of the product, and no capital inputs. It's output should be a chance output, between the product normally, and whatever it decays into. The chance weight of it decaying vs not should be included within it.
+Failure processes are how a product decays, malfunctions, or otherwise is destroyed. These must have only one input, a product unit, and no capital inputs. Its output should be a chance output between the product normally and whatever it decays into. The chance weight of it decaying vs. not should be included within it.
 
 ### Maintenance Processes
-Maintenance processes are the counter to Failure Processes. If these are called on a product, they don't even roll for failure. It requires 1 unit of the product as an input, and should have it as an output, it might have it as a chance output, but that is not required.
+Maintenance processes are the counter to Failure Processes. If these are called on a product, they don't even roll for failure. It requires 1 unit of the product as an input and should have it as an output, it might be a chance output, but that is not required.
 
 ### Scrapping Processes
 Scrapping processes are kind of like forced Failure processes, they take products and intentionally degrade them, often expending labor, and using capital to cause the items to decay more rapidly.
