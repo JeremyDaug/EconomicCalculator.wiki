@@ -32,3 +32,9 @@ Once a buyer has been connected to a seller, they follow a 3 step process to att
 3. Indirect Barter
 
 The initial meeting costs a decent chunk of time [0.3 Time]; each step used costs a small piece of time [0.1].
+
+The first step is only used if Money exists in the market (a product with a Salability of 0.9 or higher). In this step, they attempt to purchase using Money. It's in the interest of the seller to return change in this case, which allows him to improve their budget fairly. [[Salability may alter the value of the money here, this has yet to be fully thought out and will be put on hold]].
+
+The Second Step, Direct Barter, is used if the first fails or is skipped. It can also be used as a backup if needed. Here the buyer tries to offer something to the seller which satisfies their desires. The Buyer offers what he has on hand to try and buy things. If unsuccessful, the buyer gets a second chance as the seller asks for something he wants more specifically.
+
+The Third Step, Indirect Barter, is where the buyer tries to 'force' the seller to accept what he has. In this case, he offers what he has on hand such that it's AMV * Salability(min [0.05]) >= the AMV of the item being asked for. In this case, the seller will accept, viewing the items gained as 'probably' capable of being traded to others later, due to the sheer excess value. In this case, no change is returned, discouraging this from being used.
