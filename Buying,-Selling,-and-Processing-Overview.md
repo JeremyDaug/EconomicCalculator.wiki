@@ -1,8 +1,10 @@
 Buying and Selling are the main economic actions and, as such, deserve extra attention to how they function.
 
-Buyers are those who go out seeking things. Buying can be done by States, Institutions, Firms, and Pops, who have the agency to act.
+Actions in the market are [currently] broken into Buyers and Sellers. 
 
-Sellers offer things to the market, but it's less clean than Buyers. Almost all Buyers can be sellers, but only at different times. 
+Sellers offer things to the market, announcing the product/goods they are willing to sell. 
+
+Buyers are those who go out seeking things. They go out into the market with a shopping list and try to find those items.
 
 - Firms are sellers so long as they are organized; disorganized firms cannot sell in a unified manner.
 - Pops are only sellers if they are the workers of Disorganized firms. They can also be sellers to a lesser extent but will tend to focus on selling undesired products. Merchant Firms (specifically Pawn Merchants) will focus on buying up from them quickly.
@@ -38,3 +40,25 @@ The first step is only used if Money exists in the market (a product with a Sala
 The Second Step, Direct Barter, is used if the first fails or is skipped. It can also be used as a backup if needed. Here the buyer tries to offer something to the seller which satisfies their desires. The Buyer offers what he has on hand to try and buy things. If unsuccessful, the buyer gets a second chance as the seller asks for something he wants more specifically.
 
 The Third Step, Indirect Barter, is where the buyer tries to 'force' the seller to accept what he has. In this case, he offers what he has on hand such that it's AMV * Salability(min [0.05]) >= the AMV of the item being asked for. In this case, the seller will accept, viewing the items gained as 'probably' capable of being traded to others later, due to the sheer excess value. In this case, no change is returned, discouraging this from being used.
+
+***
+
+# Buyer and Seller Expansion
+
+Buyers and seller can also be broken up in two more ways 'Orders' and 'Searches'.
+
+|   | Buyer | Seller |
+|---| --- | --- |
+| Auction | Reverse Auction | Auction |
+| Order | Buy Order | Sell Order |
+| Search | Buy Search | Sell Search |
+
+- Sell Order is how sellers work currently. They go to the market, spend some time and announce that they are selling an item. They typically include how much and at what price. This could be expanded further to allow them to include or exclude a price. Including one lets them alter priority in the selection process at the cost of any haggling. Excluding would de-prioritize them, but allow them to haggle more.
+
+- Buy Search is how Buyers work currently. They go to the market with what they want to purchase and go to the sellers. This is lower cost than setting up an order, but limits who they can go to and lowers the possibility that they will get everything they want, meaning they may have to go out again. It also doesn't give them a good price guarantee.
+
+- Buy Orders are the opposites of sell Orders in that rather than announcing to the market what they are offering, they announce what they are seeking. This allows them to turn the tables on sellers. They can set a price and others can fight over it. This would be particularly common when the buyer is looking to expedite his purchase at a higher cost.
+
+- Sell Search are the opposite if Buy Searches. Instead of looking for someone who offers something, they look for someone who's willing to take something. An example of this would be a someone like a salesman. They don't have the same fixed cost as a sell order, but come with the advantage of finding more buyers than would otherwise be likely.
+
+## Additional Options
