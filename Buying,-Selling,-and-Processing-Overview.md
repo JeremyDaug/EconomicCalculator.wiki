@@ -61,4 +61,6 @@ Buyers and seller can also be broken up in two more ways 'Orders' and 'Searches'
 
 - Sell Search are the opposite if Buy Searches. Instead of looking for someone who offers something, they look for someone who's willing to take something. An example of this would be a someone like a salesman. They don't have the same fixed cost as a sell order, but come with the advantage of finding more buyers than would otherwise be likely.
 
-## Additional Options
+- An Auction is the most time expensive, and can be chaotic, but tends to be the most directly profitable per unit. It can come in a few varieties, but for now it will tend to be rare. This should be relatively rare, as it requires people's active attention and can lead to overpaying. Most likely for products that are either very scarce or highly volatile.
+
+- A Reverse Auction is just as time expensive as an Auction, but instead of offering something up for purchase you offer to buy something. This brings in sellers who will try to underbid each other for the project. This has pretty much the same effect as an Auction, but in reverse.
